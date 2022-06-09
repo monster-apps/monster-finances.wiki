@@ -1,6 +1,3 @@
 
 ## Definitions
-file name should be always snake_case
-
-
--
+- file name should be always snake_case

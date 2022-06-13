@@ -4,6 +4,6 @@ Add here all the accesses and processes that needs to be add or removed
 - explain app flow
 
 ### Off-boarding 
-- delete/solve all user pending branches
+- delete/solve all user pending github branches
 - delete/solve/redirect all user cards in github board
-- remove github access
+- remove access from github/skynk

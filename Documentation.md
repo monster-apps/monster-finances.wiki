@@ -8,7 +8,7 @@ Chart example
 - Copy the markdown url that you want to change `[![](https://mermaid.ink/img/pako:eNo1jj....)`
 - Paste into the load gist input
 - Change following mermaid documentation 
-- Copy the url markdown and past it back inside the wiki/issue/readme
+- Copy the url markdown and paste the it back here inside the wiki/issue/readme
 
 ## Widgetbook
 

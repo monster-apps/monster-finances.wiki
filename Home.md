@@ -1,7 +1,7 @@
 Welcome to the monster-finances wiki!
 
 
-### Repos
+### Repositories
 
 https://github.com/monster-apps/monster-finances
 

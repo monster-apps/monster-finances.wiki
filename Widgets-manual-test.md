@@ -8,4 +8,8 @@ Docs - [https://docs.widgetbook.io/widgetbook/overview](https://docs.widgetbook.
 |_ pubspec.yaml
 ```
 
+run widgetbook
+```
+flutter run -t widgetbook/main.dart
+```
 

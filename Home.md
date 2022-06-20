@@ -20,10 +20,12 @@ https://github.com/monster-apps/pre-commit-hooks
 ### Folders structure
     .
     ├── ...
-    ├── lib                     # Documentation files (alternatively `doc`)
-    │   ├── entities            # Table of contents
-    │   ├── providers              # Frequently asked questions
-    │   ├── queries             # Miscellaneous information
-    │   ├── store            # Getting started guide
-    │   └── ...                 # etc.
+    ├── lib/
+    │   ├── entities/      # objectbox relational schema
+    │   ├── providers/     # stage management via riverpod
+    │   ├── queries/       # object box queries
+    │   ├── store/         # initialization off objectbox
+    │   ├── utils/         # shared helpers
+    │   ├── views/         # app pages widgets
+    │   ├── widgets/       # shared components between multilple pages
     └── ....

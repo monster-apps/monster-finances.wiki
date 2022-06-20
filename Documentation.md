@@ -25,7 +25,3 @@ run widgetbook
 flutter run -t widgetbook/main.dart
 ```
 
-
-## Readme files tree
-https://ascii-tree-generator.com/
-

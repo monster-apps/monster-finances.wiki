@@ -21,11 +21,13 @@ https://github.com/monster-apps/pre-commit-hooks
     .
     ├── ...
     ├── lib/
-    │   ├── entities/      # objectbox relational schema
-    │   ├── providers/     # stage management via riverpod
-    │   ├── queries/       # object box queries
-    │   ├── store/         # initialization of objectbox that will be stored in riverpod
+    |   ├── data/
+    |   |   ├── database/
+    |   |   |   ├── entities/      # objectbox relational schema
+    |   |   |   ├── queries/       # object box queries
+    |   |   |   ├── store/         # initialization of objectbox that will be stored in riverpod
+    │   ├── providers/     # state management via riverpod
     │   ├── utils/         # shared helpers
     │   ├── views/         # app pages widgets
-    │   ├── widgets/       # shared components between multilple pages
+    │   ├── widgets/       # shared components between multiple pages
     └── ....
